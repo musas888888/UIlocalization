@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.bmi.BMIController"
+      spacing="10" alignment="CENTER">
+    <padding>
+        <Insets top="16" right="16" bottom="16" left="16"/>
+    </padding>
+
+    <Label fx:id="lblClock" text="Clock"/>
+
+    <GridPane hgap="10" vgap="10">
+        <columnConstraints>
+            <ColumnConstraints halignment="RIGHT" minWidth="120"/>
+            <ColumnConstraints halignment="LEFT" minWidth="200"/>
+        </columnConstraints>
+        <children>
+            <Label fx:id="lblWeight" text="Weight (kg)" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtWeight" promptText="70" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+            <Label fx:id="lblHeight" text="Height (cm)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <TextField fx:id="txtHeight" promptText="175" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+        </children>
+    </GridPane>
+
+    <Button fx:id="btnCalculate" text="Calculate BMI" onAction="#onCalculateClick"/>
+
+    <Label fx:id="lblResult" text=""/>
+
+    <HBox spacing="8">
+        <Button fx:id="btnEN" text="EN" onAction="#onENClick"/>
+        <Button fx:id="btnFR" text="FR" onAction="#onFRClick"/>
+        <Button fx:id="btnUR" text="UR" onAction="#onURClick"/>
+        <Button fx:id="btnVI" text="VI" onAction="#onVIClick"/>
+    </HBox>
+</VBox>
