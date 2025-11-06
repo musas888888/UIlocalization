@@ -1,2 +1,4 @@
 com\example\bmi\BMIController.class
+com\example\bmi\BmiRepository.class
+com\example\bmi\Db.class
 com\example\bmi\Main.class

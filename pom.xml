@@ -9,6 +9,7 @@
   <version>1.0.0</version>
   <name>UIlocalization</name>
 
+
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     <maven.compiler.source>17</maven.compiler.source>
@@ -27,7 +28,15 @@
       <artifactId>javafx-fxml</artifactId>
       <version>${javafx.version}</version>
     </dependency>
+      <dependency>
+          <groupId>org.mariadb.jdbc</groupId>
+          <artifactId>mariadb-java-client</artifactId>
+          <version>3.4.0</version>
+      </dependency>
+
   </dependencies>
+
+
 
   <build>
     <plugins>
@@ -39,6 +48,7 @@
     <mainClass>com.example.bmi.Main</mainClass>
   </configuration>
 </plugin>
+
 
     </plugins>
   </build>
